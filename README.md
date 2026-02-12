@@ -38,7 +38,7 @@ I work across **Full-stack development, Cloud computing, and FinTech**.
 ## 📌 Selected Projects
 
 - **Powerhouse**  
-Java implementation of Tic-Tac-Toe modeled as a Markov Decision Process, featuring Value Iteration, Policy Iteration, and Q-Learning agents to demonstrate planning and reinforcement learning concepts.
+  A smart home energy management platform for real-time monitoring, automation, and cost-optimized energy consumption without additional hardware.
 
 - **Cloud-Based Bus Pass System**  
   Full-stack system built with FastAPI, React, and GCP, featuring authentication, persistence, and cloud deployment.
