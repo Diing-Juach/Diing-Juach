@@ -2,7 +2,7 @@
 
 A Computer Systems student focused on building **Secure, Scalable, and Production-Ready systems**.
 
-I work across **Full-stack development, Cybersecurity, Cloud computing, and FinTech**.
+I work across **Full-stack development, Cloud computing, and FinTech**.
 
 ---
 
@@ -37,15 +37,14 @@ I work across **Full-stack development, Cybersecurity, Cloud computing, and FinT
 
 ## 📌 Selected Projects
 
+- **Powerhouse**  
+Java implementation of Tic-Tac-Toe modeled as a Markov Decision Process, featuring Value Iteration, Policy Iteration, and Q-Learning agents to demonstrate planning and reinforcement learning concepts.
+
 - **Cloud-Based Bus Pass System**  
   Full-stack system built with FastAPI, React, and GCP, featuring authentication, persistence, and cloud deployment.
 
 - **DataLeakDetection**  
   Cloud-based system that detects and prevents SQL injection–driven data leaks.
-
-- **AI-Tictactoe**  
-Java implementation of Tic-Tac-Toe modeled as a Markov Decision Process, featuring Value Iteration, Policy Iteration, and Q-Learning agents to demonstrate planning and reinforcement learning concepts.
-
 
 ---
 
