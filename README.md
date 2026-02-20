@@ -2,7 +2,7 @@
 
 A Computer Systems student focused on building **Secure, Scalable, and Production-Ready systems**.
 
-I work across **Full-stack development, Cloud computing, and FinTech**.
+I work across **Full-stack development, Cloud computing, FinTech and Data Visualization**.
 
 ---
 
